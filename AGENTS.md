@@ -26,6 +26,7 @@ uv run --python 3.12 --with maturin --with pytest --with pillow bash -lc \
 
 Tag `vX.Y.Z` on main triggers `.github/workflows/wheels.yml`:
 builds cross-platform wheels → verifies tag matches pyproject.toml version →
+waits for an approval in Slack (`#approvals-devex`) →
 attests artifacts → publishes to PyPI via OIDC trusted publishing →
 creates GitHub Release with wheels attached.
 
