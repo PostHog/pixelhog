@@ -1,0 +1,4 @@
+version: 1
+# The owners of .github/workflows/wheels.yml can approve a release in Slack.
+owners: team-devex
+github_org: PostHog
